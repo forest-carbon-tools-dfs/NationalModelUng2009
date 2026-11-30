@@ -18,6 +18,7 @@ example for the Carbon Budget Model, and plots them.
 \item \code{\link[=ung_climate]{ung_climate()}} looks up degree-days and precipitation with climr or
 ClimateNA.
 \item \code{\link[=ung_species]{ung_species()}} lists the 25 supported species.
+\item \code{\link[=ung_get_parameters]{ung_get_parameters()}} lists Nat1 or Nat2 parameters for selected species.
 }
 }
 \seealso{

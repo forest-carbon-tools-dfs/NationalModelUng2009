@@ -75,7 +75,15 @@ A step-by-step worked example is in the vignette:
 | `ung_check()` | Lists every caution that applies to a set of predictions, with the number of rows affected. |
 | `ung_climate()`, `ung_climate_from_climatena()` | Get `dd0` and `map` (1981–2010 averages by default) for a location from [climr](https://github.com/bcgov/climr) or a local copy of ClimateNA (Windows), or from your own ClimateNA/ClimateBC output. |
 | `ung_species()` | The 25 species, with codes, scientific and common names. |
+| `ung_get_parameters()` | Nat1 or Nat2 coefficients and correction factors for one or more species, given by code, scientific name or common name. |
 | `?ung_models` | Help page on the models: equations, climate inputs, which model to use, the Nat1 correction and limitations. |
+
+To inspect parameters for a species:
+
+```r
+ung_get_parameters("black spruce", model = "Nat1")
+ung_get_parameters("black spruce", model = "Nat2")
+```
 
 ## Which model to use
 
@@ -226,6 +234,21 @@ do something about:
 
 Warnings may also be listed on demand with `ung_check()`. All other cautions
 previously discussed still apply.
+
+## Citation
+
+If you use this package, please cite:
+
+> Sattler, D. F. (2026). *NationalModelUng2009: R implementation of the Ung et al.
+> (2009) national stand-volume models.* R package version 0.1.0.
+> <https://github.com/forest-carbon-tools-dfs/NationalModelUng2009>
+
+Please also cite Ung et al. (2009), the original model reference given above.
+Both references are available in R:
+
+```r
+citation("NationalModelUng2009")
+```
 
 ## Licence
 

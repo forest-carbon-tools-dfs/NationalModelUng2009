@@ -7,5 +7,6 @@
 #' * [ung_climate()] looks up degree-days and precipitation with climr or
 #'   ClimateNA.
 #' * [ung_species()] lists the 25 supported species.
+#' * [ung_get_parameters()] lists Nat1 or Nat2 parameters for selected species.
 #' @keywords internal
 "_PACKAGE"

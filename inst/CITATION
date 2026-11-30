@@ -1,0 +1,33 @@
+citHeader("To cite NationalModelUng2009, please use both the package and model references:")
+
+bibentry(
+  bibtype = "Manual",
+  title = paste(
+    "NationalModelUng2009: R implementation of the Ung et al. (2009)",
+    "national stand-volume models"
+  ),
+  author = person(c("Derek", "Felix"), "Sattler"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  url = "https://github.com/forest-carbon-tools-dfs/NationalModelUng2009"
+)
+
+bibentry(
+  bibtype = "Article",
+  title = paste(
+    "A simple growth and yield model for assessing changes in standing",
+    "volume across Canada's forests"
+  ),
+  author = c(
+    person("C.-H.", "Ung"),
+    person(c("P.", "Y."), "Bernier"),
+    person(c("X.", "J."), "Guo"),
+    person("M.-C.", "Lambert")
+  ),
+  year = "2009",
+  journal = "The Forestry Chronicle",
+  volume = "85",
+  number = "1",
+  pages = "57--64",
+  doi = "10.5558/tfc85057-1"
+)
